@@ -1,0 +1,10 @@
+[project]
+name = "petvibe"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.0.7",
+    "django-rest-framework>=0.1.0",
+]

@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Django local settings and secrets
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Local database
+*.sqlite3
+*.sqlite3-journal
+
+# Django-generated files
+*.log
+/media/
+/staticfiles/
+
+# Test and tooling caches
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
